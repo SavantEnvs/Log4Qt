@@ -1,0 +1,19 @@
+{
+  "rootLogger": "DEBUG, console",
+  "appender": {
+    "console": {
+      "class": "org.apache.log4j.ConsoleAppender",
+      "target": "STDERR_TARGET",
+      "layout": { "class": "org.apache.log4j.PatternLayout", "conversionPattern": "%d %-5p %c - %m%n" }
+    },
+    "file": {
+      "class": "org.apache.log4j.FileAppender",
+      "file": "./json.log",
+      "append": "false",
+      "layout": { "class": "org.apache.log4j.SimpleLayout" }
+    }
+  },
+  "logger": { "fuzz": "WARN, file", "fuzz.child": ["ERROR", "file"] },
+  "additivity": { "fuzz": false },
+  "threshold": "ALL"
+}

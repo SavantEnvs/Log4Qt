@@ -1,0 +1,11 @@
+project: savantenvs/Log4Qt
+target: json_configurator
+
+cmds:
+  - cmd: /mayhem/fuzz_json_configurator
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json_configurator/testsuite

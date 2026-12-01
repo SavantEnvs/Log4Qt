@@ -1,0 +1,2 @@
+%-20.30c|%10p|%r|%d{ISO8601}|%d{ABSOLUTE}|%%|%n
+msg

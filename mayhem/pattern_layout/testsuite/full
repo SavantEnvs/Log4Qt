@@ -1,0 +1,2 @@
+%d{yyyy-MM-dd HH:mm:ss.zzz} [%-10t] %-5p %c{2} %x %X{user} %F:%L %M - %m%n
+hello world

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<log4qt>
+  <rootLogger>DEBUG, console</rootLogger>
+  <appender name="console" class="org.apache.log4j.ConsoleAppender">
+    <target>STDOUT_TARGET</target>
+    <layout class="org.apache.log4j.PatternLayout">
+      <conversionPattern>%r [%t] %p %c %x - %m%n</conversionPattern>
+    </layout>
+  </appender>
+  <appender name="f" class="org.apache.log4j.RollingFileAppender">
+    <file>./xml.log</file>
+    <maxFileSize>10KB</maxFileSize>
+    <layout class="org.apache.log4j.XMLLayout"/>
+  </appender>
+  <logger name="fuzz">INFO, f</logger>
+</log4qt>

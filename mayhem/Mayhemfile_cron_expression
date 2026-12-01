@@ -1,0 +1,11 @@
+project: savantenvs/Log4Qt
+target: cron_expression
+
+cmds:
+  - cmd: /mayhem/fuzz_cron_expression
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cron_expression/testsuite
